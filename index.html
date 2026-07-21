@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Doyoung Kim's healthcare analytics portfolio: reliable data, defensible decisions, and selected healthcare analytics projects."
+    >
+    <title>Doyoung Kim | Data Analyst</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Doyoung Kim portfolio home">
+          <span class="brand-mark" aria-hidden="true">DK</span>
+          <span>Doyoung Kim</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+          <span class="sr-only">Toggle navigation</span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <div class="nav-links" id="site-menu">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="assets/Doyoung_Kim_Data_Analyst_Resume.docx">Resume</a>
+          <a href="https://www.linkedin.com/in/doyoung-kim-hello/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/doyounghi/Healthcare-data-analysis" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="mailto:doyoungk@hawaii.edu">Email</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero-section" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Doyoung Kim - Data Analyst</p>
+          <h1 id="hero-title">From reliable data to defensible decisions.</h1>
+          <p>
+            Healthcare analytics work across managed-care reporting, experiment evaluation,
+            risk prioritization, and predictive modeling.
+          </p>
+          <div class="intro-actions" aria-label="Primary actions">
+            <a class="resume-button" href="assets/Doyoung_Kim_Data_Analyst_Resume.docx">View resume</a>
+            <a class="github-button" href="https://github.com/doyounghi/Healthcare-data-analysis" target="_blank" rel="noreferrer">Open GitHub</a>
+          </div>
+        </div>
+        <aside class="profile-proof" aria-label="Profile highlights">
+          <div class="proof-strip">
+            <span>5+ years analytics</span>
+            <span>Medicaid + Medicare</span>
+            <span>SQL - Power BI - Python</span>
+          </div>
+          <div class="education-list" aria-label="Education">
+            <article>
+              <span class="school-mark gt-mark" aria-hidden="true">GT</span>
+              <div>
+                <strong>Georgia Institute of Technology</strong>
+                <span>Master's degree, Analytics</span>
+                <small>2026 - May 2028 | Computational Data Analytics track</small>
+              </div>
+            </article>
+            <article>
+              <span class="school-mark uh-mark" aria-hidden="true">UH</span>
+              <div>
+                <strong>University of Hawaii at Manoa</strong>
+                <span>Bachelor of Science, Mathematics</span>
+                <small>2018 - 2020</small>
+              </div>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2 id="about-title">Healthcare analyst with a bias for usable evidence.</h2>
+        </div>
+        <p>
+          I build healthcare reporting and models that stakeholders can use and reviewers can audit.
+        </p>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Healthcare analytics portfolio</p>
+          <h2 id="projects-title">Three projects, each built around a decision.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-type">Risk prioritization</p>
+            <h3>Readmission Risk Stratification</h3>
+            <p>Which patients should outreach teams review first?</p>
+
+            <div class="chart-block" aria-label="Observed 30-day readmission rate by risk threshold">
+              <p class="chart-title">Observed 30-day readmission rate</p>
+              <div class="chart-row">
+                <span>Baseline</span>
+                <div class="bar-track"><div class="bar-fill muted-bar" style="width: 36%"></div></div>
+                <strong>10.67%</strong>
+              </div>
+              <div class="chart-row">
+                <span>Top 20%</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 68%"></div></div>
+                <strong>20.39%</strong>
+              </div>
+              <div class="chart-row">
+                <span>Top 10%</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 86%"></div></div>
+                <strong>25.79%</strong>
+              </div>
+              <div class="chart-row">
+                <span>Top 5%</span>
+                <div class="bar-track"><div class="bar-fill accent-strong" style="width: 100%"></div></div>
+                <strong>30.06%</strong>
+              </div>
+            </div>
+
+            <dl>
+              <div><dt>Signal</dt><dd><strong>Top 10%</strong> captured 24.17% of observed readmissions.</dd></div>
+              <div><dt>Decision</dt><dd>Use a patient-level roster for a monitored outreach pilot.</dd></div>
+              <div><dt>Method</dt><dd>Patient-aware validation, leakage review, subgroup monitoring.</dd></div>
+            </dl>
+            <a class="project-link" href="https://github.com/doyounghi/Healthcare-data-analysis/tree/main/03_risk_stratification_intervention_prioritization" target="_blank" rel="noreferrer">View risk model on GitHub <span aria-hidden="true">&nearr;</span></a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Program evaluation</p>
+            <h3>Diabetes Peer Support A/B Test</h3>
+            <p>Did peer support improve diabetes testing compliance?</p>
+
+            <div class="chart-block" aria-label="Diabetes testing compliance comparison">
+              <p class="chart-title">Testing compliance by outreach group</p>
+              <div class="chart-row">
+                <span>Standard</span>
+                <div class="bar-track"><div class="bar-fill muted-bar" style="width: 89%"></div></div>
+                <strong>37.6%</strong>
+              </div>
+              <div class="chart-row">
+                <span>Peer support</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 100%"></div></div>
+                <strong>42.3%</strong>
+              </div>
+              <p class="chart-note">+4.7 percentage points | p = 0.0023</p>
+            </div>
+
+            <dl>
+              <div><dt>Signal</dt><dd><strong>+4.7 pp lift</strong> with statistically significant evidence.</dd></div>
+              <div><dt>Decision</dt><dd>Expand selectively, then fix enrollment and attendance drop-off.</dd></div>
+              <div><dt>Method</dt><dd>Randomized comparison, funnel review, adjusted sensitivity analysis.</dd></div>
+            </dl>
+            <a class="project-link" href="https://github.com/doyounghi/Healthcare-data-analysis/tree/main/02_diabetes_peer_support_ab_testing" target="_blank" rel="noreferrer">View experiment on GitHub <span aria-hidden="true">&nearr;</span></a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Member analytics</p>
+            <h3>Member Cost &amp; Care-Gap Modeling</h3>
+            <p>What member patterns explain cost, care gaps, and utilization?</p>
+
+            <div class="metric-panel" aria-label="Selected cost model validation metrics">
+              <p class="chart-title">Selected cost model validation</p>
+              <div class="metric-grid">
+                <div><span>R&sup2;</span><strong>0.772</strong></div>
+                <div><span>MAE</span><strong>$371</strong></div>
+                <div><span>RMSE</span><strong>$644</strong></div>
+              </div>
+            </div>
+
+            <dl>
+              <div><dt>Signal</dt><dd><strong>Gradient Boosting</strong> captured nonlinear cost patterns.</dd></div>
+              <div><dt>Decision</dt><dd>Segment members for care-gap, engagement, and cost review.</dd></div>
+              <div><dt>Method</dt><dd>EDA, model comparison, residual diagnostics, leakage-aware features.</dd></div>
+            </dl>
+            <a class="project-link" href="https://github.com/doyounghi/Healthcare-data-analysis/tree/main/01_medicare_and_medicaid_member_analysis" target="_blank" rel="noreferrer">View member model on GitHub <span aria-hidden="true">&nearr;</span></a>
+          </article>
+        </div>
+      </section>
+
+
+      <section class="note-section" aria-label="Data note">
+        <p>
+          Portfolio projects use synthetic healthcare-style data and public de-identified data. They demonstrate
+          workflow, judgment, and decision framing; they are not clinical or financial evidence.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Doyoung Kim | Healthcare analytics, SQL, Power BI, Python</p>
+      <div class="footer-links">
+        <a href="assets/Doyoung_Kim_Data_Analyst_Resume.docx">Resume</a>
+        <a href="https://www.linkedin.com/in/doyoung-kim-hello/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/doyounghi/Healthcare-data-analysis" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="mailto:doyoungk@hawaii.edu">Email</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
