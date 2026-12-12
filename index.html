@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Doyoung Kim's healthcare analytics portfolio: reliable data, defensible decisions, and selected healthcare analytics projects."
+      content="Doyoung Kim's analytics portfolio: case studies in bank marketing optimization and readmission risk stratification."
     >
     <title>Doyoung Kim | Data Analyst</title>
     <link rel="stylesheet" href="styles.css">
@@ -30,7 +30,7 @@
           <a href="#about">About</a>
           <a href="assets/Doyoung_Kim_Data_Analyst_Resume.docx">Resume</a>
           <a href="https://www.linkedin.com/in/doyoung-kim-hello/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://github.com/doyounghi/Healthcare-data-analysis" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://github.com/doyounghi/data-analytics-and-ml-portfolio" target="_blank" rel="noreferrer">GitHub</a>
           <a href="mailto:doyoungk@hawaii.edu">Email</a>
         </div>
       </nav>
@@ -40,14 +40,14 @@
       <section class="hero-section" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow">Doyoung Kim - Data Analyst</p>
-          <h1 id="hero-title">From reliable data to defensible decisions.</h1>
+          <h1 id="hero-title">Who should we reach first, and why?</h1>
           <p>
-            Healthcare analytics work across managed-care reporting, experiment evaluation,
-            risk prioritization, and predictive modeling.
+            I use data to decide who to reach when time and budget are limited.
+            These case studies apply that question to hospital follow-up and bank marketing.
           </p>
           <div class="intro-actions" aria-label="Primary actions">
             <a class="resume-button" href="assets/Doyoung_Kim_Data_Analyst_Resume.docx">View resume</a>
-            <a class="github-button" href="https://github.com/doyounghi/Healthcare-data-analysis" target="_blank" rel="noreferrer">Open GitHub</a>
+            <a class="github-button" href="https://github.com/doyounghi/data-analytics-and-ml-portfolio" target="_blank" rel="noreferrer">Open GitHub</a>
           </div>
         </div>
         <aside class="profile-proof" aria-label="Profile highlights">
@@ -62,7 +62,7 @@
               <div>
                 <strong>Georgia Institute of Technology</strong>
                 <span>Master's degree, Analytics</span>
-                <small>2026 - May 2028 | Computational Data Analytics track</small>
+                <small>2026 - Present | Computational Data Analytics track</small>
               </div>
             </article>
             <article>
@@ -83,21 +83,21 @@
           <h2 id="about-title">Healthcare analyst with a bias for usable evidence.</h2>
         </div>
         <p>
-          I build healthcare reporting and models that stakeholders can use and reviewers can audit.
+          My background spans managed-care analytics and banking. I build reporting and models that stakeholders can use and reviewers can audit.
         </p>
       </section>
 
       <section class="projects-section" id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
-          <p class="eyebrow">Healthcare analytics portfolio</p>
-          <h2 id="projects-title">Three projects, each built around a decision.</h2>
+          <p class="eyebrow">Selected case studies</p>
+          <h2 id="projects-title">Two projects, two outreach decisions.</h2>
         </div>
 
         <div class="project-grid">
-          <article class="project-card">
-            <p class="project-type">Risk prioritization</p>
+          <article class="project-card" id="readmission-risk">
+            <p class="project-type">Risk prioritization &middot; Public de-identified data</p>
             <h3>Readmission Risk Stratification</h3>
-            <p>Which patients should outreach teams review first?</p>
+            <p>Which patients should care teams review first when they cannot follow up with everyone?</p>
 
             <div class="chart-block" aria-label="Observed 30-day readmission rate by risk threshold">
               <p class="chart-title">Observed 30-day readmission rate</p>
@@ -124,61 +124,33 @@
             </div>
 
             <dl>
-              <div><dt>Signal</dt><dd><strong>Top 10%</strong> captured 24.17% of observed readmissions.</dd></div>
-              <div><dt>Decision</dt><dd>Use a patient-level roster for a monitored outreach pilot.</dd></div>
-              <div><dt>Method</dt><dd>Patient-aware validation, leakage review, subgroup monitoring.</dd></div>
+              <div><dt>Signal</dt><dd>The <strong>top 10% of test encounters</strong> captured 24.17% of observed readmissions.</dd></div>
+              <div><dt>Decision</dt><dd>Deduplicate the shortlist into a patient roster for a monitored pilot. The model does not show that outreach prevents readmissions.</dd></div>
+              <div><dt>Method</dt><dd>Kept each patient on one side of the train/test split and evaluated ranking at fixed outreach capacity.</dd></div>
             </dl>
-            <a class="project-link" href="https://github.com/doyounghi/Healthcare-data-analysis/tree/main/03_risk_stratification_intervention_prioritization" target="_blank" rel="noreferrer">View risk model on GitHub <span aria-hidden="true">&nearr;</span></a>
+            <a class="project-link" href="https://github.com/doyounghi/data-analytics-and-ml-portfolio/blob/main/03_risk_stratification_intervention_prioritization/README.md" target="_blank" rel="noreferrer">Read the readmission case study</a>
           </article>
 
-          <article class="project-card">
-            <p class="project-type">Program evaluation</p>
-            <h3>Diabetes Peer Support A/B Test</h3>
-            <p>Did peer support improve diabetes testing compliance?</p>
+          <article class="project-card" id="bank-marketing">
+            <p class="project-type">Marketing analytics &amp; optimization</p>
+            <h3>Bank Marketing Outreach Optimization</h3>
+            <p>Who should a bank call when staff time, budget, and contact limits are fixed?</p>
 
-            <div class="chart-block" aria-label="Diabetes testing compliance comparison">
-              <p class="chart-title">Testing compliance by outreach group</p>
-              <div class="chart-row">
-                <span>Standard</span>
-                <div class="bar-track"><div class="bar-fill muted-bar" style="width: 89%"></div></div>
-                <strong>37.6%</strong>
-              </div>
-              <div class="chart-row">
-                <span>Peer support</span>
-                <div class="bar-track"><div class="bar-fill" style="width: 100%"></div></div>
-                <strong>42.3%</strong>
-              </div>
-              <p class="chart-note">+4.7 percentage points | p = 0.0023</p>
-            </div>
-
-            <dl>
-              <div><dt>Signal</dt><dd><strong>+4.7 pp lift</strong> with statistically significant evidence.</dd></div>
-              <div><dt>Decision</dt><dd>Expand selectively, then fix enrollment and attendance drop-off.</dd></div>
-              <div><dt>Method</dt><dd>Randomized comparison, funnel review, adjusted sensitivity analysis.</dd></div>
-            </dl>
-            <a class="project-link" href="https://github.com/doyounghi/Healthcare-data-analysis/tree/main/02_diabetes_peer_support_ab_testing" target="_blank" rel="noreferrer">View experiment on GitHub <span aria-hidden="true">&nearr;</span></a>
-          </article>
-
-          <article class="project-card">
-            <p class="project-type">Member analytics</p>
-            <h3>Member Cost &amp; Care-Gap Modeling</h3>
-            <p>What member patterns explain cost, care gaps, and utilization?</p>
-
-            <div class="metric-panel" aria-label="Selected cost model validation metrics">
-              <p class="chart-title">Selected cost model validation</p>
+            <div class="metric-panel" aria-label="Bank marketing benchmark results">
+              <p class="chart-title">Modeled net contribution vs. a greedy value ranking</p>
               <div class="metric-grid">
-                <div><span>R&sup2;</span><strong>0.772</strong></div>
-                <div><span>MAE</span><strong>$371</strong></div>
-                <div><span>RMSE</span><strong>$644</strong></div>
+                <div><span>Tight</span><strong>+9.0&ndash;13.3%</strong></div>
+                <div><span>Base</span><strong>+6.2&ndash;6.7%</strong></div>
+                <div><span>Expanded</span><strong>Tied</strong></div>
               </div>
             </div>
 
             <dl>
-              <div><dt>Signal</dt><dd><strong>Gradient Boosting</strong> captured nonlinear cost patterns.</dd></div>
-              <div><dt>Decision</dt><dd>Segment members for care-gap, engagement, and cost review.</dd></div>
-              <div><dt>Method</dt><dd>EDA, model comparison, residual diagnostics, leakage-aware features.</dd></div>
+              <div><dt>Method</dt><dd>Estimated pre-call subscription probabilities from 45,211 public UCI records, then compared call lists using synthetic costs, returns, and operating limits.</dd></div>
+              <div><dt>Decision</dt><dd>Use integer optimization when time or budget is tight. Under the expanded scenario, the simpler value ranking tied.</dd></div>
+              <div><dt>Limit</dt><dd>Modeled returns are not realized profit. The simulated randomized pilot was inconclusive and does not establish real-world lift.</dd></div>
             </dl>
-            <a class="project-link" href="https://github.com/doyounghi/Healthcare-data-analysis/tree/main/01_medicare_and_medicaid_member_analysis" target="_blank" rel="noreferrer">View member model on GitHub <span aria-hidden="true">&nearr;</span></a>
+            <a class="project-link" href="https://github.com/doyounghi/data-analytics-and-ml-portfolio/blob/main/04_bank_marketing_history_segmentation/README.md" target="_blank" rel="noreferrer">Read the bank marketing case study</a>
           </article>
         </div>
       </section>
@@ -186,8 +158,8 @@
 
       <section class="note-section" aria-label="Data note">
         <p>
-          Portfolio projects use synthetic healthcare-style data and public de-identified data. They demonstrate
-          workflow, judgment, and decision framing; they are not clinical or financial evidence.
+          The readmission case uses public de-identified data. The bank case pairs public campaign records
+          with synthetic economics. Neither case demonstrates real-world outreach impact.
         </p>
       </section>
     </main>
@@ -197,7 +169,7 @@
       <div class="footer-links">
         <a href="assets/Doyoung_Kim_Data_Analyst_Resume.docx">Resume</a>
         <a href="https://www.linkedin.com/in/doyoung-kim-hello/" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a href="https://github.com/doyounghi/Healthcare-data-analysis" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://github.com/doyounghi/data-analytics-and-ml-portfolio" target="_blank" rel="noreferrer">GitHub</a>
         <a href="mailto:doyoungk@hawaii.edu">Email</a>
       </div>
     </footer>
