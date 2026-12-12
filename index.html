@@ -85,6 +85,7 @@
         <p>
           My background is in banking and healthcare. Across both, I check what the data can tell us, build a model when it helps, and show where the evidence falls short.
         </p>
+        <p class="portfolio-proof"><strong>Built 10+ Power BI dashboards</strong> for business teams.</p>
       </section>
 
       <section class="projects-section" id="projects" aria-labelledby="projects-title">
@@ -99,29 +100,36 @@
             <h3>Readmission Risk Stratification</h3>
             <p>Which patients should care teams review first when they cannot follow up with everyone?</p>
 
-            <div class="chart-block" aria-label="Observed 30-day readmission rate by risk threshold">
-              <p class="chart-title">Observed 30-day readmission rate</p>
-              <div class="chart-row">
-                <span>Baseline</span>
-                <div class="bar-track"><div class="bar-fill muted-bar" style="width: 36%"></div></div>
-                <strong>10.67%</strong>
+            <figure class="case-viz risk-viz" aria-labelledby="risk-viz-title">
+              <figcaption id="risk-viz-title"><span>Readmission &middot; Held-out data</span><strong>Review 10%. Capture nearly a quarter.</strong></figcaption>
+              <div class="waffle-pair">
+                <div>
+                  <strong class="viz-number">10%</strong><span>of encounters selected</span>
+                  <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+
+                    <defs>
+                      <pattern id="enc-empty" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.25" class="waffle-muted"/></pattern>
+                      <pattern id="enc-active" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.25" class="waffle-on"/></pattern>
+                    </defs>
+                    <rect width="100" height="100" fill="url(#enc-empty)"/>
+                    <rect y="90" width="100" height="10" fill="url(#enc-active)"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong class="viz-number">24.17%</strong><span>of readmissions captured</span>
+                  <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+
+                    <defs>
+                      <pattern id="read-empty" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.25" class="waffle-muted"/></pattern>
+                      <pattern id="read-active" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.25" class="waffle-on"/></pattern>
+                    </defs>
+                    <rect width="100" height="100" fill="url(#read-empty)"/>
+                    <path d="M0 70H40V80H100V100H0Z" fill="url(#read-active)"/>
+                  </svg>
+                </div>
               </div>
-              <div class="chart-row">
-                <span>Top 20%</span>
-                <div class="bar-track"><div class="bar-fill" style="width: 68%"></div></div>
-                <strong>20.39%</strong>
-              </div>
-              <div class="chart-row">
-                <span>Top 10%</span>
-                <div class="bar-track"><div class="bar-fill" style="width: 86%"></div></div>
-                <strong>25.79%</strong>
-              </div>
-              <div class="chart-row">
-                <span>Top 5%</span>
-                <div class="bar-track"><div class="bar-fill accent-strong" style="width: 100%"></div></div>
-                <strong>30.06%</strong>
-              </div>
-            </div>
+              <p class="viz-note">The shortlisted group had a <strong>25.79%</strong> observed readmission rate, vs. <strong>10.67%</strong> overall. Each dot represents about one percentage point.</p>
+            </figure>
 
             <dl>
               <div><dt>Signal</dt><dd>The <strong>top 10% of test encounters</strong> captured 24.17% of observed readmissions.</dd></div>
@@ -136,14 +144,37 @@
             <h3>Bank Marketing Outreach Optimization</h3>
             <p>Who should a bank call when staff time, budget, and contact limits are fixed?</p>
 
-            <div class="metric-panel" aria-label="Bank marketing benchmark results">
-              <p class="chart-title">Modeled net contribution vs. a greedy value ranking</p>
-              <div class="metric-grid">
-                <div><span>Tight</span><strong>+9.0&ndash;13.3%</strong></div>
-                <div><span>Base</span><strong>+6.2&ndash;6.7%</strong></div>
-                <div><span>Expanded</span><strong>Tied</strong></div>
-              </div>
-            </div>
+            <figure class="case-viz bank-viz" aria-labelledby="bank-viz-title">
+              <figcaption id="bank-viz-title"><span>Bank marketing &middot; Base scenario</span><strong>More signups or higher modeled return?</strong></figcaption>
+              <svg class="policy-plot" viewBox="0 0 350 172" aria-hidden="true" focusable="false">
+                <g class="plot-grid">
+                  <path d="M46 20H326 M46 76H326 M46 132H326 M46 20V132 M186 20V132 M326 20V132"/>
+                </g>
+                <g class="plot-label">
+                  <text x="40" y="24" text-anchor="end">&euro;8k</text><text x="40" y="80" text-anchor="end">&euro;6k</text><text x="40" y="136" text-anchor="end">&euro;4k</text>
+                  <text x="46" y="148" text-anchor="middle">27</text><text x="186" y="148" text-anchor="middle">31</text><text x="326" y="148" text-anchor="middle">35</text>
+                  <text x="186" y="166" text-anchor="middle">Expected subscriptions</text>
+                </g>
+                <rect class="value-mark" x="87.85" y="48.93" width="8" height="8" rx="1"/>
+                <circle class="optimal-mark" cx="197.55" cy="40.67" r="6"/>
+                <path class="probability-mark" d="M286.8 121.27l7 7-7 7-7-7z"/>
+                <g class="plot-name">
+                  <text x="92" y="75" text-anchor="middle">Value ranking</text>
+                  <text x="208" y="34">Optimized list</text>
+                  <text x="284" y="111" text-anchor="middle">Probability ranking</text>
+                </g>
+              </svg>
+              <table class="policy-values">
+                <caption class="sr-only">Expected subscriptions and modeled net contribution by call-list policy, base scenario totals</caption>
+                <thead><tr><th scope="col">Call list</th><th scope="col">Exp. subs</th><th scope="col">Modeled net</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><span class="policy-key key-optimal" aria-hidden="true"></span>Optimized</th><td>31.33</td><td>&euro;7,262</td></tr>
+                  <tr><th scope="row"><span class="policy-key key-probability" aria-hidden="true"></span>By probability</th><td>33.88</td><td>&euro;4,133</td></tr>
+                  <tr><th scope="row"><span class="policy-key key-value" aria-hidden="true"></span>By value</th><td>28.31</td><td>&euro;6,824</td></tr>
+                </tbody>
+              </table>
+              <p class="viz-note">Totals across three evaluation blocks with the same limits per policy. Returns are modeled using synthetic costs and values.</p>
+            </figure>
 
             <dl>
               <div><dt>Method</dt><dd>Estimated pre-call subscription probabilities from 45,211 public UCI records, then compared call lists using synthetic costs, returns, and operating limits.</dd></div>
