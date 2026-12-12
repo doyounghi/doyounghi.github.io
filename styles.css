@@ -2,9 +2,10 @@
   color-scheme: light;
   --primary: #1a2530;
   --accent: #00a896;
+  --accent-ink: #006458;
   --background: #f4f7f6;
   --text: #222222;
-  --muted: #5d6872;
+  --muted: #394a56;
   --soft-accent: rgba(0, 168, 150, 0.1);
   --bg: #f4f7f6;
   --panel: #ffffff;
@@ -174,7 +175,7 @@ a {
 
 .eyebrow {
   margin: 0 0 0.55rem;
-  color: var(--accent);
+  color: var(--accent-ink);
   font-size: 0.75rem;
   font-weight: 900;
   letter-spacing: 0.08em;
@@ -310,7 +311,7 @@ p {
 }
 
 .resume-button {
-  background: var(--accent);
+  background: var(--accent-ink);
   color: #ffffff;
 }
 
@@ -348,7 +349,7 @@ p {
 
 .project-type {
   margin-bottom: 0.9rem;
-  color: var(--accent);
+  color: var(--accent-ink);
   font-size: 0.72rem;
   font-weight: 900;
   text-transform: uppercase;
@@ -523,9 +524,9 @@ p {
   align-items: center;
   gap: 0.35rem;
   padding: 0.55rem 0.7rem;
-  border: 1px solid var(--accent);
+  border: 1px solid var(--accent-ink);
   border-radius: var(--radius);
-  background: var(--accent);
+  background: var(--accent-ink);
   color: #ffffff;
   font-weight: 850;
   text-decoration: none;
@@ -556,7 +557,7 @@ p {
 .project-link:focus-visible,
 .resume-button:hover,
 .resume-button:focus-visible {
-  background: #008f80;
+  background: #005649;
   box-shadow: 0 8px 18px rgba(0, 168, 150, 0.2);
   transform: translateY(-1px);
 }
@@ -590,6 +591,10 @@ p {
 .about-section p {
   margin-bottom: 0;
   font-size: 0.98rem;
+}
+
+.about-section > p {
+  color: #263643;
 }
 
 .about-section h2 {
@@ -645,7 +650,7 @@ p {
 }
 
 .site-footer a {
-  color: var(--accent);
+  color: var(--accent-ink);
   font-weight: 900;
 }
 
